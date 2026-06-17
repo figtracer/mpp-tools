@@ -58,7 +58,7 @@ type FlowCase = {
   verify_body_preserved?: boolean
 }
 
-const secretKey = 'conformance-secret'
+const secretKey = 'conformance-secret-key-minimum-32'
 const realm = 'conformance'
 const port = Number(process.env.MPP_FLOW_PORT ?? 43999)
 const flowPath = process.env.MPP_FLOW_CASES
